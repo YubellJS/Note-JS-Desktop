@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "site": "notejs-downloads-465216",
+    "public": "dist/store-downloads",
+    "ignore": ["**/.*", "**/node_modules/**"],
+    "headers": [{
+      "source": "**/*.exe",
+      "headers": [
+        {"key": "Content-Type", "value": "application/octet-stream"},
+        {"key": "Content-Disposition", "value": "attachment"}
+      ]
+    }]
+  }
+}
